@@ -1,0 +1,20 @@
+{
+  "name": "flask_openid",
+  "package": "Flask-OpenID",
+  "version": "1.0.0",
+  "title": "مكتبة flask_openid — مكتبة flask_openid للغة APL للغة APL",
+  "description": "مكتبة flask_openid للغة APL. كلمات عربية للغة APL تلف حزمة flask_openid.",
+  "entry": "flask_openid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Flask-OpenID"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_openid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_openid"
+}
