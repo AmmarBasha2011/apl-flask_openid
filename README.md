@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة flask_openid للغة APL
 
 مكتبة flask_openid للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_openid`.
